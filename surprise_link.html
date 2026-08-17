@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A Little Surprise ✨</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;font-family:Arial,sans-serif;background:linear-gradient(135deg,#e9ddff,#ffe4ef,#fff4d8);color:#57465a;overflow:hidden}
+.card{width:min(90%,410px);padding:35px 25px;text-align:center;background:#ffffffcc;border-radius:28px;box-shadow:0 15px 45px #50325a2e;backdrop-filter:blur(10px)}
+.icon{font-size:58px;animation:pulse 1.8s infinite}h1{font-size:28px;margin:12px 0 8px}.sub{font-size:15px;opacity:.7;margin-bottom:25px}
+button{border:0;padding:14px 27px;border-radius:999px;background:#9b78d4;color:white;font-weight:bold;font-size:15px;cursor:pointer}
+#surprise{display:none}#surprise h2{color:#d85b91;font-size:30px;margin-bottom:8px}p{line-height:1.7;font-size:16px}
+.confetti{position:fixed;top:-30px;font-size:22px;animation:drop 4.5s linear forwards}
+@keyframes pulse{50%{transform:scale(1.08)}}@keyframes drop{to{transform:translateY(110vh) rotate(500deg);opacity:0}}
+</style></head>
+<body>
+<div class="card">
+<div id="intro"><div class="icon">🎁</div><h1>Ada sesuatu buat kamu...</h1><div class="sub">Jangan penasaran dulu 😌</div><button onclick="reveal()">Buka sekarang ✨</button></div>
+<div id="surprise"><div class="icon">🎂💗</div><h2>Happy Birthday!</h2>
+<p>Untuk <b>Nanay</b> 💐<br><br>Semoga selalu diberikan kesehatan, umur yang panjang, kebahagiaan, rezeki yang lancar, dan semua hal baik yang Nanay harapkan. Semoga hari-hari ke depannya dipenuhi banyak alasan untuk tersenyum. 🥹✨<br><br>Pokoknya hari ini harus bahagia! 🎉<br><br><b>Selamat ulang tahun, Nanay! ❤️</b></p></div>
+</div>
+<script>
+function reveal(){document.getElementById('intro').style.display='none';document.getElementById('surprise').style.display='block';let a=['💗','💕','✨','🎉','🌸','🎈'];for(let i=0;i<35;i++){let x=document.createElement('div');x.className='confetti';x.textContent=a[Math.floor(Math.random()*a.length)];x.style.left=Math.random()*100+'vw';x.style.animationDelay=Math.random()*1.5+'s';document.body.appendChild(x);setTimeout(()=>x.remove(),5000)}}
+</script></body></html>
